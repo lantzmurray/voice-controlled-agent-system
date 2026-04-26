@@ -41,3 +41,7 @@ htmlcov/
 
 # Memory storage
 memory/memory_store.json
+
+#audio
+*.wav
+*.mp3   
