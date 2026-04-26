@@ -1,0 +1,8 @@
+streamlit>=1.28.0
+requests>=2.31.0
+openai-whisper>=20231117
+numpy<2.0.0
+scipy>=1.11.0
+pyttsx3>=2.90
+tinydb>=4.8.0
+pyaudio>=0.2.11
