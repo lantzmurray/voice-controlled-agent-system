@@ -2,6 +2,10 @@
 
 A voice-powered research assistant that records audio input, transcribes it to text, runs it through a multi-agent pipeline (search → summarize → fact-check → report), and speaks the final report aloud. Perfect for hands-free research and accessibility.
 
+## Screenshot
+
+![VoiceControlledAgent](VoiceControlledAgent.png)
+
 ## Features
 
 - **Voice Input**: Record 5-second audio clips for research queries
@@ -76,7 +80,7 @@ A voice-powered research assistant that records audio input, transcribes it to t
 
 1. **Navigate to the project directory**:
    ```bash
-   cd SchoolOfAI/Official/soai-15
+   cd SchoolOfAI/Official/soai-15-voice-controlled-agent
    ```
 
 2. **Create a virtual environment**:
@@ -176,7 +180,7 @@ The system supports any Ollama model. Recommended models:
 ## Project Structure
 
 ```
-soai-15/
+soai-15-voice-controlled-agent/
 ├── agents/
 │   ├── __init__.py
 │   ├── base.py                    # Shared LLM and memory utilities
